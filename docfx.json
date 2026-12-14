@@ -27,6 +27,9 @@
         ],
         "src": "non-version"
       },
+      { "files": ["*.md"], "group": "webview2-4402-50", "src": "1-0-4402-50/interop", "dest": "interop" },
+      { "files": ["*.md"], "group": "webview2-4402-50", "src": "1-0-4402-50/winrt", "dest": "microsoft_web_webview2_core" },
+      { "files": ["**/*.yml"], "group": "webview2-4402-50", "src": "1-0-4402-50" },
       { "files": ["*.md"], "group": "webview2-4370-26", "src": "1-0-4370-26/interop", "dest": "interop" },
       { "files": ["*.md"], "group": "webview2-4370-26", "src": "1-0-4370-26/winrt", "dest": "microsoft_web_webview2_core" },
       { "files": ["**/*.yml"], "group": "webview2-4370-26", "src": "1-0-4370-26" },
@@ -415,6 +418,7 @@
     "template": [],
     "dest": "webview2-winrt",
     "groups": {
+      "webview2-4402-50": { "moniker_range": "webview2-winrt-1.0.4402.50" },
       "webview2-4370-26": { "moniker_range": "webview2-winrt-1.0.4370.26" },
       "webview2-4314-35": { "moniker_range": "webview2-winrt-1.0.4314.35" },
       "webview2-4258-31": { "moniker_range": "webview2-winrt-1.0.4258.31" },
